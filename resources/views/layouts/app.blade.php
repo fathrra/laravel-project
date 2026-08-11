@@ -11,6 +11,7 @@
 </head>
 <body>
 
+
     @include('layouts.header')
 
     <div class="wrap">
